@@ -1,0 +1,27 @@
+<main class="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
+
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600 tracking-tight">
+        Gerenciamento de Clientes
+      </h1>
+
+      <nav class="flex items-center space-x-4">
+        <a routerLink="/" routerLinkActive="font-semibold text-blue-700"
+          class="text-gray-600 hover:text-blue-600 transition-colors duration-200">
+          Listagem
+        </a>
+        <a routerLink="/novo"
+          class="px-4 py-2 rounded-md bg-blue-600 text-white hover:bg-blue-700 shadow-md transition-transform duration-200 hover:scale-105">
+          + Novo Cliente
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="max-w-7xl mx-auto px-6 py-10">
+    <div class="">
+      <router-outlet></router-outlet>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,32 @@
+<form [formGroup]="form" (ngSubmit)="salvar()" class="space-y-4 p-6 bg-white shadow rounded">
+    <div>
+        <label class="block text-sm font-medium">Nome</label>
+        <input formControlName="nome" class="mt-1 w-full border rounded px-3 py-2" />
+        <div *ngIf="form.controls['nome'].invalid && form.controls['nome'].touched" class="text-red-500 text-sm">
+            Nome é obrigatório
+        </div>
+    </div>
+
+    <div>
+        <label class="block text-sm font-medium">Email</label>
+        <input formControlName="email" type="email" class="mt-1 w-full border rounded px-3 py-2" />
+        <div *ngIf="form.controls['email'].invalid && form.controls['email'].touched" class="text-red-500 text-sm">
+            Email inválido
+        </div>
+    </div>
+
+    <div>
+        <label class="block text-sm font-medium">CPF/CNPJ</label>
+        <input formControlName="documento" class="mt-1 w-full border rounded px-3 py-2" />
+    </div>
+
+    <div>
+        <label class="block text-sm font-medium">Status</label>
+        <select formControlName="status" class="mt-1 w-full border rounded px-3 py-2">
+            <option value="ativo">Ativo</option>
+            <option value="inativo">Inativo</option>
+        </select>
+    </div>
+
+    <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded">Salvar</button>
+</form>
